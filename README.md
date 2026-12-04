@@ -25,4 +25,4 @@ Agent systems, evaluation theory, and quantitative measurement.
 
 Obsidian: [inkback](https://github.com/abhaymettu/obsidian-inkback), [ametrine](https://github.com/abhaymettu/obsidian-ametrine), [sync-open](https://github.com/abhaymettu/obsidian-sync-open). Papers and write-ups at **[abhaymettu.com](https://www.abhaymettu.com)**.
 
-<sub>B.S. Economics, UW-Madison, May 2026, CS and data science minors · previously SWE intern at Martin (YC S23) · [LinkedIn](https://linkedin.com/in/abhaymettu)</sub>
+<sub>B.S. Economics, UW-Madison, May 2026, certificates in computer sciences and data science · previously SWE intern at Martin (YC S23) · [LinkedIn](https://linkedin.com/in/abhaymettu)</sub>
