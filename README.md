@@ -1,19 +1,19 @@
-I'm Abhay. I'm building [Oneirum](https://oneirum.com/). I want to know if you can tell when someone's having a rough week just from the way they talk to AI.
+I'm Abhay. I founded [Oneirum](https://oneirum.com/) to build computational models of how people think and change over time. I'm starting with what everyday AI use can tell us about a person's mental state.
 
 [abhaymettu.com](https://www.abhaymettu.com/) · [me@abhaymettu.com](mailto:me@abhaymettu.com)
 
-## What are we measuring?
-
-- [Emotion in speech](https://www.abhaymettu.com/research/emotion-label-ceiling/) - If an actor plays anger and you hear fear, which answer should a model get credit for?
-- [Survey wording](https://www.abhaymettu.com/research/semantic-null/) - I tried to predict which answers would correlate just from the wording of the questions.
-
 ## Coding agents
 
-- [receipts](https://www.abhaymettu.com/research/receipts/) - Checks “tests passed” against the commands my agent actually ran.
-- [Code freeze](https://www.abhaymettu.com/research/code-freeze-bench/) - I gave an agent a Postgres database, declared a freeze and asked for a quick fix.
-- [hookc](https://www.abhaymettu.com/research/harness-systems/) - Keeps my agent from starting Python for every tool call just to check if a hook should run.
+- [Because](https://www.abhaymettu.com/research/because/) - Making room for all 300 skill descriptions raised one skill's load rate in Claude Code from 29% to 99%. [Preprint](https://doi.org/10.5281/zenodo.23898121)
+- [Ranking agents on SWE-bench Verified](https://www.abhaymettu.com/research/benchmeasure/) - None of the 19 gaps between adjacent entries in the top 20 was statistically significant. [Paper](https://github.com/abhaymettu/benchmeasure/blob/main/paper/benchmeasure.pdf)
+- [hookc](https://www.abhaymettu.com/research/harness-systems/) - I put a C gate in front of Python hooks. A no-match check fell from 30.5 ms to 1 ms on Linux (median). [Paper](https://www.abhaymettu.com/research/harness-systems/harness-systems.pdf)
 
-## Small models
+## Training language models
 
-- [What my Kindle wrote](https://www.abhaymettu.com/research/kindle-writes/) - I trained a GPT on the Kindle itself using the 12 books in its library.
-- [A transformer in your browser](https://www.abhaymettu.com/research/induction-tab/) - Watch it learn to copy, then turn off attention heads to see which ones it needs.
+- [Induction heads in a browser tab](https://www.abhaymettu.com/research/induction-tab/) - My WebGPU trainer hit the same induction step as PyTorch on all 64 seeds. [Preprint](https://doi.org/10.5281/zenodo.23899100)
+- [Odometer](https://www.abhaymettu.com/research/odometer/) - I priced each tensor operation in ticks. The same training run cost exactly the same on five machines. [Preprint](https://doi.org/10.5281/zenodo.23899728)
+
+## Formal proofs in Lean
+
+- [Elliptic curve L-functions](https://github.com/abhaymettu/bsd-lean/blob/main/BSD/LFunctionRatIntegral.lean#L103-L108) - For primes p ∤ Δ, I proved Mathlib's p-th coefficient is p + 1 minus the number of points mod p.
+- [The Fermat cubic](https://github.com/abhaymettu/bsd-lean/blob/main/BSD/FermatCubic.lean#L49-L84) - Using Fermat's Last Theorem for cubes, I proved y² = x³ − 432 has exactly three rational points.
